@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "date": "2026-02-30",
+        "description": "ssssaaaaadsadasd",
+        "amount": "280.0"
+    },
+    {
+        "id": 2,
+        "date": "2026-02-30",
+        "description": "sa",
+        "amount": 280.0
+    },
+    {
+        "id": 3,
+        "date": "13:46:17",
+        "description": "Timer",
+        "amount": 5.0
+    },
+    {
+        "id": 4,
+        "date": "2026-06-25",
+        "description": "Popcorn in the cinema",
+        "amount": 2.0
+    }
+]
